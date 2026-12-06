@@ -1,8 +1,9 @@
 package com.project.Train_Booking_System.service;
 
-import com.project.Train_Booking_System.dto.response.CompartmentResponseDto;
+
+import com.project.Train_Booking_System.dto.response.TicketResponseDto;
 
 public interface TicketService {
-	  CompartmentResponseDto getTicket(String ticketNumber, String email);
+	  TicketResponseDto getTicket(String ticketNumber, String email);
 
 }

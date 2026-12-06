@@ -18,8 +18,8 @@ public interface SeatRepository extends JpaRepository<Seat, Long> {
 
 	    List<Seat> findByStatus(String status);
 	    
-//	    @Lock(LockModeType.PESSIMISTIC_WRITE)
-//	    @Query("SELECT s FROM Seat s WHERE s.id = :id")
-//	    Optional<Seat> findByIdForUpdate(@Param("id") Long id);
+	    @Lock(LockModeType.PESSIMISTIC_WRITE)
+	    @Query("SELECT s FROM Seat s WHERE s.id = :id")
+	    Optional<Seat> findByIdForUpdate(@Param("id") Long id);
 
 }
